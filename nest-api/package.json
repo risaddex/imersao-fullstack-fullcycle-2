@@ -21,15 +21,15 @@
     "test:e2e": "jest --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@nestjs/common": "^7.6.13",
+    "@nestjs/common": "^12.7.6",
     "@nestjs/config": "^0.6.3",
     "@nestjs/core": "^7.6.13",
     "@nestjs/mapped-types": "*",
     "@nestjs/microservices": "^7.6.15",
     "@nestjs/mongoose": "^7.2.4",
     "@nestjs/platform-express": "^7.6.13",
-    "@nestjs/platform-socket.io": "^7.6.15",
-    "@nestjs/websockets": "^7.6.15",
+    "@nestjs/platform-socket.io": "^12.7.6",
+    "@nestjs/websockets": "^12.7.6",
     "kafkajs": "^1.15.0",
     "mongoose": "^5.12.3",
     "reflect-metadata": "^0.1.13",
